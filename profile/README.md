@@ -4,7 +4,7 @@
 
 TimeMobius 是围绕 **Mobius 大模型** 进行开放协作与生态建设的组织。我们关注大模型在 **更低算力成本、更高训练效率、更强长序列能力** 方向上的持续演进，探索在有限资源下验证模型 **scaling law** 的可行路径，并推动模型架构、训练方法和应用落地的协同发展。
 
-Mobius 是 [**开放原子开源基金会** 支持的孵化期项目](https://www.openatom.cn/projects#incubation)，由 **华北计算技术研究所** 捐赠及贡献。
+Mobius 是 [**开放原子开源基金会**](https://www.openatom.cn/projects#incubation) 支持的孵化期项目，由 **华北计算技术研究所** 捐赠及贡献。
 
 ## 我们在做什么
 
